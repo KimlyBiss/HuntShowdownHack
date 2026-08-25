@@ -1,0 +1,60 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "HuntShowdownHack/1.0.0": {
+        "dependencies": {
+          "Fasm.NET": "1.70.3",
+          "MemorySharp": "1.0.0"
+        },
+        "runtime": {
+          "HuntShowdownHack.dll": {}
+        }
+      },
+      "Fasm.NET/1.70.3": {
+        "runtime": {
+          "lib/Fasm.NET.dll": {
+            "assemblyVersion": "1.0.4939.27955",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "MemorySharp/1.0.0": {
+        "dependencies": {
+          "Fasm.NET": "1.70.3"
+        },
+        "runtime": {
+          "lib/MemorySharp.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HuntShowdownHack/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Fasm.NET/1.70.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AtYdojSWvyKrqrx4y8yE25c9U3ZvXFI/5QbBwDUaRv+ApD/K2GRF/hthTwh1RC3WsOUXXSr1ZknqrEkRWxfGVQ==",
+      "path": "fasm.net/1.70.3",
+      "hashPath": "fasm.net.1.70.3.nupkg.sha512"
+    },
+    "MemorySharp/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BuKJuRMsWWqzoMfqdAhbz6OjtNyU7NV1l/Dg7sbpVfiHwQxnjLIOlwM0+0341+bpZgQv+YBIeD78+HZFFinssg==",
+      "path": "memorysharp/1.0.0",
+      "hashPath": "memorysharp.1.0.0.nupkg.sha512"
+    }
+  }
+}
